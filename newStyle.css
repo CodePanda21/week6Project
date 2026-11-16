@@ -1,0 +1,59 @@
+html, body, .hero {
+    height: 100%;
+}
+
+/* Background */
+body {
+    background-color: #fef1de;
+}
+
+/* Hero Image */
+.hero {
+    background-image: url("images/vecteezy_mountain-and-lake-nature-background-vector_26286835.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.content {
+    text-align: center;
+    position: absolute;
+    padding: 5%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+
+    font-family: "Agrave Pro", sans-serif;
+}
+
+/* Nav Bar */
+.row {
+    padding: 1rem 1rem 1rem 1rem;
+}
+
+.list-group-item {
+    background-color: #c48f5d;
+    font-family: "Agrave Pro", sans-serif;
+    font-weight: bold;
+    border: none;
+    text-align: center;
+}
+
+.list-group-item:not(.active) {
+    color: #4d4e49;
+}
+
+/* Content */
+.tab-content {
+    color: #191e17;
+}
+
+
+/* Footer */
+footer {
+    background-color: #165366;
+    font-family: "Agrave Pro", sans-serif;
+    color: #6496af;
+    padding: 1rem;
+}
