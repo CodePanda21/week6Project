@@ -12,6 +12,7 @@ body {
     background-image: url("images/vecteezy_mountain-and-lake-nature-background-vector_26286835.jpg");
     background-repeat: no-repeat;
     background-position: center;
+    background-size: cover;
 }
 
 .content {
