@@ -51,6 +51,20 @@ body {
     color: #191e17;
 }
 
+figure {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+figure img {
+    object-fit: cover;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+}
 
 /* Footer */
 footer {
