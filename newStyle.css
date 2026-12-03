@@ -64,12 +64,17 @@ figure img {
     border-radius: 10px;
     width: 100%;
     height: auto;
+    aspect-ratio: 3/2;
 }
 
 /* Footer */
 footer {
     background-color: #165366;
     font-family: "Agrave Pro", sans-serif;
-    color: #6496af;
     padding: 1rem;
+    text-align: center;
+}
+
+footer a {
+    color: white;
 }
