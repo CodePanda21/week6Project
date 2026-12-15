@@ -1,256 +1,275 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Invasive Species in California</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>California's Invasive Fauna</title>
+
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="newStyle.css" />
+    <!-- Link Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Bitcount+Single:wght@100..900&family=Bitter:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Import BootStrap v6 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Hero Image -->
     <div class="hero">
-        <div class="content">
-            <h1>Invasive Species in California</h1>
-            <p>and what they look like</p>
-        </div>
+      <div class="content">
+        <h1>California's Invasive Fauna</h1>
+        <p>who they are and what you can do</p>
+      </div>
     </div>
-
-    <div class="d-flex align-items-start">
-        <div class="nav nav-pills nav-pills-vertical me-4" id="v-pills-tab" role="tablist" aria-orientation="vertical">
-            <button class="nav-link active" id="v-pills-home-tab" data-bs-toggle="tab" data-bs-target="#v-pills-home" type="button" role="tab" aria-controls="v-pills-home" aria-selected="true">Home</button>
-            <button class="nav-link" id="v-pills-profile-tab" data-bs-toggle="tab" data-bs-target="#v-pills-profile" type="button" role="tab" aria-controls="v-pills-profile" aria-selected="false">Mammals</button>
-            <button class="nav-link" id="v-pills-messages-tab" data-bs-toggle="tab" data-bs-target="#v-pills-messages" type="button" role="tab" aria-controls="v-pills-messages" aria-selected="false">Birds</button>
-            <button class="nav-link" id="v-pills-settings-tab" data-bs-toggle="tab" data-bs-target="#v-pills-settings" type="button" role="tab" aria-controls="v-pills-settings" aria-selected="false">Reptiles</button>
-            <button class="nav-link" id="v-pills-settings2-tab" data-bs-toggle="tab" data-bs-target="#v-pills-settings2" type="button" role="tab" aria-controls="v-pills-settings2" aria-selected="false">Amphibians</button>
-            <button class="nav-link" id="v-pills-settings3-tab" data-bs-toggle="tab" data-bs-target="#v-pills-settings3" type="button" role="tab" aria-controls="v-pills-settings3" aria-selected="false">Fish</button>
-            <button class="nav-link" id="v-pills-settings4-tab" data-bs-toggle="tab" data-bs-target="#v-pills-settings4" type="button" role="tab" aria-controls="v-pills-settings4" aria-selected="false">Invertebrates</button>
-        </div>messages
-        <div class="tab-content" id="v-pills-tabContent">
-            <div class="tab-pane show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab" tabindex="0">
-                <h2>What Are Invasive Species?</h2>
-                <p>Invasive species are none-native species that cause harm to the environment, economy, or human health.</p>
-                <h2>What To Do If You Spot One?</h2>
-                <p>If you encounter one of these creatures, reach out to California's Department of Fish and Wildlife at (886) 440-9530, or submit a form on their site.</p>
-            </div>
-            <div class="tab-pane" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab" tabindex="0">
-
-                <div id="carouselStacked1" class="carousel slide">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <div>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked1" data-bs-slide="prev">
-                                <span class="carousel-icon-prev" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
-                            </button>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked1" data-bs-slide="next">
-                                <span class="carousel-icon-next" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button>
-                        </div>
-                    </div>
-                    <div class="carousel-inner rounded-5">
-                        <div class="carousel-item active">
-                        <img src="https://media.istockphoto.com/id/1253807114/photo/invasive-rodent-called-myocastor-coypus-commonly-known-as-nutria-swimming-in-river-with-head.jpg?s=612x612&w=0&k=20&c=ILMJ85r5y5QATj9OIZwxBIIE9HEygt3k9_UTKhAO9AM=" class="d-block w-100">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://media.istockphoto.com/id/1213850825/photo/nutria-with-yellow-teeth.jpg?s=612x612&w=0&k=20&c=fWt8BFP-1p2-7vUcD5Y5IwTf5hK8ZB4IWLmZjpMBY6o=" class="d-block w-100" alt="...">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://media.istockphoto.com/id/2091930270/photo/nutria-aquatic-rodent-with-young.jpg?s=612x612&w=0&k=20&c=yx5ZL_L821mF-WDTSbRkE5XtpHbeTEB7RI4F3LcQo_g=" class="d-block w-100" alt="...">
-                        </div>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <hr>
-                <br>
-                <br>
-                <h2>Nutria</h2>
-                <p><em>Myocastor coypus</em></p>
-            </div>
-            <div class="tab-pane" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab" tabindex="0">
-
-                <div id="carouselStacked2" class="carousel slide">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <div>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked2" data-bs-slide="prev">
-                                <span class="carousel-icon-prev" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
-                            </button>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked2" data-bs-slide="next">
-                                <span class="carousel-icon-next" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button>
-                        </div>
-                    </div>
-                    <div class="carousel-inner rounded-5">
-                        <div class="carousel-item active">
-                        <img src="https://media.istockphoto.com/id/506287144/photo/swan-in-water.jpg?s=612x612&w=0&k=20&c=1d_PcOGTEwfghF0crIyQYzpv5IaYd5L8P_yirBwbxk4=" class="d-block w-100">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://media.istockphoto.com/id/1061312434/photo/a-mute-swan-family-swims-in-the-ocean.jpg?s=612x612&w=0&k=20&c=QUheXHDDT--mR4QrPSwOhaGDdJbrkWogruQ1XCDKMBs=" class="d-block w-100" alt="...">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://media.istockphoto.com/id/1477549759/photo/mute-swan-cygnus-olor-flying-over-a-lake-in-the-english-garden-in-munich-germany.jpg?s=612x612&w=0&k=20&c=PNtdyY7mtQAjDHNnH8W8W00O3tZ2CowOMKqcFFAMPhk=" class="d-block w-100" alt="...">
-                        </div>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <hr>
-                <br>
-                <br>
-                <h2>Mute Swan</h2>
-                <p><em>Cygnus olor</em></p>
-
-            </div>
-            <div class="tab-pane" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab" tabindex="0">
-
-                <div id="carouselStacked3" class="carousel slide">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <div>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked3" data-bs-slide="prev">
-                                <span class="carousel-icon-prev" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
-                            </button>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked3" data-bs-slide="next">
-                                <span class="carousel-icon-next" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button>
-                        </div>
-                    </div>
-                    <div class="carousel-inner rounded-5">
-                        <div class="carousel-item active">
-                        <img src="https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/116/2020/10/photo_20-1024x683.jpg" class="d-block w-100">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/116/2020/10/IMG_4759-1024x683.jpg" class="d-block w-100" alt="...">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/116/2020/10/IMG_2755a.jpg" class="d-block w-100" alt="...">
-                        </div>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <hr>
-                <br>
-                <br>
-                <h2>Southern Watersnake</h2>
-                <p><em>Nerodia fasciata</em></p>
-
-            </div>
-            <div class="tab-pane" id="v-pills-settings2" role="tabpanel" aria-labelledby="v-pills-settings2-tab" tabindex="0">
-
-                <div id="carouselStacked4" class="carousel slide">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <div>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked4" data-bs-slide="prev">
-                                <span class="carousel-icon-prev" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
-                            </button>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked4" data-bs-slide="next">
-                                <span class="carousel-icon-next" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button>
-                        </div>
-                    </div>
-                    <div class="carousel-inner rounded-5">
-                        <div class="carousel-item active">
-                        <img src="https://wildlife.ca.gov/portals/0/Images/Invasives/Species/CoquiAdult1.jpg" class="d-block w-100">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://wildlife.ca.gov/portals/0/Images/Invasives/Species/CoquiAdult2.jpg" class="d-block w-100" alt="...">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://wildlife.ca.gov/portals/0/Images/Invasives/Species/CoquiJuvie1.jpg" class="d-block w-100" alt="...">
-                        </div>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <hr>
-                <br>
-                <br>
-                <h2>Common Coqui</h2>
-                <p><em>Eleutherodactylus coqui</em></p>
-
-            </div>
-            <div class="tab-pane" id="v-pills-settings3" role="tabpanel" aria-labelledby="v-pills-settings3-tab" tabindex="0">
-
-                <div id="carouselStacked5" class="carousel slide">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <div>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked5" data-bs-slide="prev">
-                                <span class="carousel-icon-prev" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
-                            </button>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked5" data-bs-slide="next">
-                                <span class="carousel-icon-next" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button>
-                        </div>
-                    </div>
-                    <div class="carousel-inner rounded-5">
-                        <div class="carousel-item active">
-                        <img src="https://nas.er.usgs.gov/XIMAGESERVERX/2019/20190724103114.jpg" class="d-block w-100">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://pondguru.com/wp-content/uploads/2026/01/how-long-do-grass-carp-live-1-1024x683.jpg" class="d-block w-100" alt="...">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://wildlife.ca.gov/portals/0/Images/Invasives/Species/Grass-Carp_Michigan-Sea-Grant.jpg" class="d-block w-100" alt="...">
-                        </div>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <hr>
-                <br>
-                <br>
-                <h2>Grass Carp</h2>
-                <p><em>Ctenopharyngodon idella</em></p>
-
-            </div>
-            <div class="tab-pane" id="v-pills-settings4" role="tabpanel" aria-labelledby="v-pills-settings4-tab" tabindex="0">
-
-                <div id="carouselStacked6" class="carousel slide">
-                    <div class="d-flex justify-content-between align-items-center">
-                        <div>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked6" data-bs-slide="prev">
-                                <span class="carousel-icon-prev" aria-hidden="true"></span>
-                                <span class="visually-hidden">Previous</span>
-                            </button>
-                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked6" data-bs-slide="next">
-                                <span class="carousel-icon-next" aria-hidden="true"></span>
-                                <span class="visually-hidden">Next</span>
-                            </button>
-                        </div>
-                    </div>
-                    <div class="carousel-inner rounded-5">
-                        <div class="carousel-item active">
-                        <img src="https://media.istockphoto.com/id/471775253/photo/chinese-mitten-crab-eriocheir-sinensis.jpg?s=612x612&w=0&k=20&c=IYzUBkf-dqI_82_ianf2qZNKespaTHHwHseQU0SQAvU=" class="d-block w-100">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://s3.animalia.bio/animals/photos/medium/original/large-crab-in-holland-eriocheir-sinensis.webp?id=5207697176055abf4009f391e2c54529" class="d-block w-100" alt="...">
-                        </div>
-                        <div class="carousel-item">
-                        <img src="https://s3.animalia.bio/animals/photos/medium/original/ecomare-chinese-wolhandkrab-pcd05050chinesewolhandkrabsd.webp?id=f4f8bf1e52c649d603feac290ac626ce" class="d-block w-100" alt="...">
-                        </div>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <hr>
-                <br>
-                <br>
-                <h2>Chinese Mitten Crab</h2>
-                <p><em>Eriocheir sinensis</em></p>
-
-            </div>
+    <!-- Nav Bar -->
+    <div class="row">
+      <div class="col-3">
+        <div class="list-group" id="list-tab" role="tablist">
+          <a
+            class="list-group-item list-group-item-action active"
+            id="list-home-list"
+            data-bs-toggle="tab"
+            href="#list-home"
+            role="tab"
+            aria-controls="list-home"
+            >Home</a
+          >
+          <details
+            class="list-group-item list-group-item-action"
+            name="closing">
+            <summary>Mammals</summary>
+            <div class="detail-body mammals-nav"></div>
+          </details>
+          <details
+          class="list-group-item list-group-item-action"
+          name="closing">
+            <summary>Birds</summary>
+            <div class="detail-body birds-nav"></div>
+          </details>
+          <details
+          class="list-group-item list-group-item-action"
+          name="closing">
+            <summary>Reptiles</summary>
+            <div class="detail-body reptiles-nav"></div>
+          </details>
+          <details
+          class="list-group-item list-group-item-action"
+          name="closing">
+            <summary>Amphibians</summary>
+            <div class="detail-body amphibians-nav"></div>
+          </details>
+          <details
+          class="list-group-item list-group-item-action"
+          name="closing">
+            <summary>Fishes</summary>
+            <div class="detail-body fishes-nav"></div>
+          </details>
+          <details
+          class="list-group-item list-group-item-action"
+          name="closing">
+            <summary>Invertebrates</summary>
+            <div class="detail-body invertebrates-nav"></div>
+          </details>
+          <a
+            class="list-group-item list-group-item-action"
+            id="list-action-list"
+            data-bs-toggle="tab"
+            href="#list-action"
+            role="tab"
+            aria-controls="list-action"
+            >Actionable Steps</a
+          >
         </div>
+      </div>
+      <!-- Content -->
+      <div class="col-9">
+        <div class="tab-content" id="list-tabContent">
+          <!-- Home Tab -->
+          <div
+            class="tab-pane show active"
+            id="list-home"
+            role="tabpanel"
+            aria-labelledby="list-home-list"
+          >
+            <h2>Welcome!</h2>
+            <p>
+              This site discusses the various invasive species in California,
+              their impact, and the steps one can take to stop them.
+            </p>
+            <p>
+              But first, what are invasive species? According to the Department
+              of Fish and Wildlife, invasive species are organisms that are not
+              native to an environment, and once introduced, they establish,
+              quickly reproduce and spread, and cause harm to the environment,
+              economy, or human health.
+            </p>
+            <h3>How Did They Get Here?</h3>
+            <ul>
+              <li>Commercial shipping</li>
+              <li>Brought in as sources of food, fur, or pets</li>
+              <li>Unintentionally spread via vehicles, boats, and equipment</li>
+            </ul>
+          </div>
+          <!-- Mammals -->
+          <div
+            class="tab-pane"
+            id="list-mammals"
+            role="tabpanel"
+            aria-labelledby="list-mammals-list"
+          >
+            <figure>
+              <img src="" class="img-fluid" alt="">
+              <figcaption></figcaption>
+            </figure>
+            <h6></h6>
+            <h2></h2>
+            <p></p>
+            <h3>Habitat</h3>
+            <p></p>
+            <h3>Impact</h3>
+            <p></p>
+          </div>
+          <!-- Birds -->
+          <div
+            class="tab-pane"
+            id="list-birds"
+            role="tabpanel"
+            aria-labelledby="list-birds-list"
+          >
+            <figure>
+              <img src="" class="img-fluid" alt="">
+              <figcaption></figcaption>
+            </figure>
+            <h6></h6>
+            <h2></h2>
+            <p></p>
+            <h3>Habitat</h3>
+            <p></p>
+            <h3>Impact</h3>
+            <p></p>
+          </div>
+          <!-- Reptiles -->
+          <div
+            class="tab-pane"
+            id="list-reptiles"
+            role="tabpanel"
+            aria-labelledby="list-reptiles-list"
+          >
+            <figure>
+              <img src="" class="img-fluid" alt="">
+              <figcaption></figcaption>
+            </figure>
+            <h6></h6>
+            <h2></h2>
+            <p></p>
+            <h3>Habitat</h3>
+            <p></p>
+            <h3>Impact</h3>
+            <p></p>
+          </div>
+          <!-- Amphibians -->
+          <div
+            class="tab-pane"
+            id="list-amphibians"
+            role="tabpanel"
+            aria-labelledby="list-amphibians-list"
+          >
+            <figure>
+              <img src="" class="img-fluid" alt="">
+              <figcaption></figcaption>
+            </figure>
+            <h6></h6>
+            <h2></h2>
+            <p></p>
+            <h3>Habitat</h3>
+            <p></p>
+            <h3>Impact</h3>
+            <p></p>
+          </div>
+          <!-- Fishes -->
+          <div
+            class="tab-pane"
+            id="list-fishes"
+            role="tabpanel"
+            aria-labelledby="list-fishes-list"
+          >
+            <figure>
+              <img src="" class="img-fluid" alt="">
+              <figcaption></figcaption>
+            </figure>
+            <h6></h6>
+            <h2></h2>
+            <p></p>
+            <h3>Habitat</h3>
+            <p></p>
+            <h3>Impact</h3>
+            <p></p>
+          </div>
+          <!-- Invertebrates -->
+          <div
+            class="tab-pane"
+            id="list-invertebrates"
+            role="tabpanel"
+            aria-labelledby="list-invertebrates-list"
+          >
+            <figure>
+              <img src="" class="img-fluid" alt="">
+              <figcaption></figcaption>
+            </figure>
+            <h6></h6>
+            <h2></h2>
+            <p></p>
+            <h3>Habitat</h3>
+            <p></p>
+            <h3>Impact</h3>
+            <p></p>
+          </div>
+          <!-- Action -->
+          <div
+            class="tab-pane"
+            id="list-action"
+            role="tabpanel"
+            aria-labelledby="list-action-list"
+          >
+            <h2>What Can You Do?</h2>
+            <p>
+              If you see one of the species listed in these pages, try taking
+              detailed pictures of it as well as pictures of the immediate
+              environment where the sighting occurred. To report a sighting,
+              fill out a form on California's Department of Fish and Wildlife
+              website or call (866) 440-9530.
+            </p>
+            <p>
+              For a more updated list of species, please check the
+              <a href="https://wildlife.ca.gov/"
+                >Department of Fish and Wildlife's</a
+              >
+              website.
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
-</body>
-<footer></footer>
+    <script src="script.js"></script>
+  </body>
+  <footer>
+    <a href="https://www.vecteezy.com/free-vector/nature"
+      >Nature Vectors by Vecteezy</a
+    >
+  </footer>
 </html>
-
