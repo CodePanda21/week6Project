@@ -57,13 +57,16 @@ figure {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    background-color: #165366;
+    color: white;
+    border-radius: 10px;
+    padding: 5px 0 5px 0;
 }
 
 figure img {
     object-fit: cover;
-    border-radius: 10px;
-    width: 100%;
-    height: auto;
+    /* border-radius: 10px; */
+    height: 20vw;
     aspect-ratio: 3/2;
 }
 
